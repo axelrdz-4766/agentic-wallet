@@ -376,6 +376,19 @@ Hoy conectamos una tienda. Imagina que mañana pudieras decir «Vega, ponme el p
 
 Tu agente ya conoce tus preferencias y tu presupuesto. **¿Por qué tendrías que presentarte de nuevo en cada tienda?**
 
+### Referencias científicas
+
+<details>
+<summary><strong>Consultar las cinco fuentes bibliográficas y publicaciones originales</strong></summary>
+
+1. Häubl, G. y Trifts, V. (2000). [Consumer Decision Making in Online Shopping Environments: The Effects of Interactive Decision Aids](https://doi.org/10.1287/mksc.19.1.4.15178). *Marketing Science*, 19(1), 4–21.
+2. Scheibehenne, B., Greifeneder, R. y Todd, P. M. (2010). [Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload](https://doi.org/10.1086/651235). *Journal of Consumer Research*, 37(3), 409–425.
+3. Chernev, A., Böckenholt, U. y Goodman, J. (2015). [Choice Overload: A Conceptual Review and Meta-Analysis](https://doi.org/10.1016/j.jcps.2014.08.002). *Journal of Consumer Psychology*, 25(2), 333–358. [Texto completo en PDF](https://chernev.com/wp-content/uploads/2017/02/ChoiceOverload_JCP_2015.pdf).
+4. Im, H., Ju, H. W. y Johnson, K. K. P. (2021). [Beyond Visual Clutter: The Interplay Among Products, Advertisements, and the Overall Webpage](https://doi.org/10.1108/JRIM-10-2020-0213). *Journal of Research in Interactive Marketing*, 15(4), 804–821.
+5. INEGI (18 de febrero de 2026). [Valor Agregado Bruto del Comercio Electrónico 2024](https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/vabcoel/vabcoel2024_CP.pdf). Comunicado de prensa 9/26. Resultados preliminares.
+
+</details>
+
 > **Durante décadas, optimizamos las tiendas para que las personas encontraran productos.**
 >
 > **Quizá sea momento de optimizar los productos para que los agentes encuentren lo que las personas necesitan.**
