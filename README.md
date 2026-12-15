@@ -65,9 +65,29 @@ Cuando dices **«compra el segundo»**, tu agente conserva la oferta que viste e
 
 Tu agente consulta el pedido y te devuelve el **mismo folio**, su estado y el saldo disponible.
 
-### ¿Por qué tres opciones?
+## ¿Y si el problema de comprar fuera tener que elegir?
 
-Empezamos con tres mouses. Al crecer a 30 productos, mantuvimos hasta tres por turno y añadimos «enséñame otros tres». En una tienda simulada, un recomendador redujo el esfuerzo de búsqueda. Un metaanálisis encontró que el efecto de ofrecer más opciones varía entre estudios. **Nuestra hipótesis sigue abierta.** Para quienes aún exploran, ¿mostrar tres opciones en vez de cinco reduce el esfuerzo sin empeorar la elección? [Ver los estudios y cómo lo mediremos](RESEARCH.md).
+Una búsqueda de «libros de misterio» puede devolver miles de títulos. ¿Cuántos tendrías que comparar para encontrar uno que tú y tu mamá quieran leer juntos?
+
+En Agentic Wallet, el agente usa lo que ya le contaste para recomendarte hasta tres opciones y explicarte por qué podrían gustarte. Tú decides si quieres seguir explorando.
+
+> «Ninguno me convence. Enséñame otros tres».
+
+### ¿Qué sabemos sobre el esfuerzo de elegir?
+
+| Investigación | Hallazgo |
+| --- | --- |
+| [Scheibehenne, Greifeneder y Todd (2010)](https://doi.org/10.1086/651235) | En 50 experimentos con 5,036 participantes, el efecto promedio de la sobrecarga de elección fue casi nulo. Los resultados variaron mucho entre estudios. |
+| [Chernev, Böckenholt y Goodman (2015)](https://chernev.com/wp-content/uploads/2017/02/ChoiceOverload_JCP_2015.pdf) | En 99 observaciones con 7,202 participantes, la complejidad de las opciones y la incertidumbre sobre las propias preferencias influyeron en cuándo resultaba difícil elegir. |
+| [Häubl y Trifts (2000)](https://doi.org/10.1287/mksc.19.1.4.15178) | En una tienda simulada, una herramienta de recomendación redujo el esfuerzo de búsqueda y mejoró la calidad de las decisiones. |
+
+### Nuestra hipótesis
+
+Empezamos con tres opciones porque el catálogo entero cabía en tres tarjetas. Cuando llegamos a 30 productos, conservamos ese límite por turno. Después revisamos estos estudios. Ninguno establece que tres sea el número óptimo.
+
+**Creemos que, si todavía estás explorando, comparar tres opciones por turno en vez de cinco podría requerir menos esfuerzo mental y ayudarte a elegir un producto que se ajuste igual de bien a tus preferencias.**
+
+Falta comprobarlo con compradores. [Consulta el experimento propuesto y las referencias completas](RESEARCH.md).
 
 ## 52 domingos
 
@@ -362,8 +382,4 @@ Tu agente ya conoce tus preferencias y tu presupuesto. **¿Por qué tendrías qu
 
 ---
 
-**Octopus Labs** · Monterrey, México · [Hackatón México 2026](https://hackatonmexico.com/)
-
-[Volver al inicio](#inicio) · [Conectar la simulación](https://agentic-wallet-demo.up.railway.app/conectar) · [Ver el registro del chat](#un-centavo-un-solo-gasto)
-
-Para presentar sin conexión, descarga el repositorio en **Code → Download ZIP**. Extrae la carpeta completa y abre [Agentic-Wallet.html](Agentic-Wallet.html) en tu navegador. Los videos y las imágenes están incluidos. Para probar el servicio en un chat necesitas internet.
+[Hackatón México 2026](https://hackatonmexico.com/)
