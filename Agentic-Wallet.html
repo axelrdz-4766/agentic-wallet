@@ -1266,9 +1266,52 @@ body{background:#050d19;margin:0}article.markdown-body{max-width:880px;margin:0 
 <blockquote><p>«Vega, quiero regalarle algo a mi mamá. Últimamente casi no nos vemos».</p></blockquote>
 <p>Tu agente recuerda que a ella le encanta adivinar al culpable a media película. Consulta el catálogo de una librería y te propone un libro de misterios para resolver juntos, uno cada domingo.</p>
 <p>Hasta ahora, tú ibas a la tienda. <strong>¿Y si la tienda llegara a tu conversación?</strong></p>
-<p><strong><a href="https://agentic-wallet-demo.up.railway.app/conectar">Probar sin dinero</a></strong> · <a href="#corto">Ver el corto · 1:39</a> · <a href="#evento">Probar CoDi por $0.01</a> · <a href="#PRUEBAS">Resultados</a></p>
+<p><strong>Agentic Wallet</strong> conecta una tienda con tu agente de IA mediante MCP. Tú autorizas el pago con CoDi desde tu banco. Un proyecto de <strong>Octopus Labs</strong> para el <a href="https://hackatonmexico.com/">Hackatón México 2026</a>.</p>
+<p><strong><a href="https://agentic-wallet-demo.up.railway.app/conectar">Probar sin dinero</a></strong> · <a href="#pago-real">Ver el pago real</a> · <a href="#corto">Ver el corto · 1:39</a> · <a href="#evento">Probar CoDi por $0.01</a> · <a href="#PRUEBAS">Resultados</a></p>
+<h2>¿Cuánto esfuerzo debería costarte elegir?</h2>
+<p>En una librería puedes decir «a mi mamá le encanta resolver misterios» y dejar que el librero te haga una buena pregunta. Frente a un buscador, te toca traducir esa misma idea a palabras clave, géneros y filtros.</p>
+<p>En México, el comercio electrónico de bienes y servicios representó el <strong>6.9 % del PIB en 2024</strong>. Su valor agregado alcanzó 2.31 billones de pesos a precios corrientes y creció <strong>7.1 % en términos reales</strong> frente a 2023, según el <a href="https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/vabcoel/vabcoel2024_CP.pdf">INEGI</a>. ¿Cuánto del trabajo de buscar y comparar podemos delegar?</p>
+<h3>¿Por qué tres?</h3>
+<p>La primera versión mostraba tres mouses porque eran todo el catálogo. Cuando llegamos a 30 productos, mantuvimos hasta tres por turno. Puedes recorrer los diez artículos de cada categoría diciendo «enséñame otros tres» o cambiar el criterio a mitad de la búsqueda con «mejor uno que podamos leer juntos».</p>
+<p><strong>Nuestra hipótesis, pendiente de validación.</strong> Si aún no sabes exactamente qué quieres, comparar tres opciones por turno en lugar de cinco podría requerir menos esfuerzo mental y ayudarte a elegir algo que se ajuste igual de bien a tus preferencias. En ambos casos, el agente explica su recomendación y puedes pedir más opciones.</p>
+<p><a href="#experimento">Cómo pondremos a prueba esta hipótesis</a> · <a href="#referencias">Artículos y datos originales</a></p>
+<details>
+<summary><strong>Qué encontramos en la literatura y qué decidimos construir</strong></summary>
+<table>
+<thead>
+<tr>
+<th>Pregunta</th>
+<th>Qué encontraron otros investigadores</th>
+<th>Nuestra decisión de diseño</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>¿Más opciones siempre dificultan elegir?</td>
+<td><a href="https://doi.org/10.1086/651235">Scheibehenne, Greifeneder y Todd (2010)</a> analizaron 50 experimentos con 5,036 participantes. El efecto promedio fue casi nulo, con diferencias importantes entre estudios.</td>
+<td>Mostrar una selección inicial y conservar el acceso al resto del catálogo.</td>
+</tr>
+<tr>
+<td>¿Cuándo pesa más la elección?</td>
+<td><a href="https://chernev.com/wp-content/uploads/2017/02/ChoiceOverload_JCP_2015.pdf">Chernev, Böckenholt y Goodman (2015)</a> reunieron 99 observaciones de 7,202 participantes. Importaban la complejidad de las opciones, la dificultad de la tarea, la incertidumbre sobre las preferencias y el objetivo de la persona.</td>
+<td>Usar las preferencias que el comprador ya expresó y aclarar las ambigüedades antes de crear un pedido.</td>
+</tr>
+<tr>
+<td>¿Puede ayudar un agente?</td>
+<td>En una tienda simulada, <a href="https://doi.org/10.1287/mksc.19.1.4.15178">Häubl y Trifts (2000)</a> observaron que una herramienta de recomendación redujo el esfuerzo de búsqueda y mejoró la calidad de las decisiones.</td>
+<td>Filtrar primero y explicar después qué característica hace que una opción encaje mejor.</td>
+</tr>
+<tr>
+<td>¿Qué cambia al llenar la pantalla?</td>
+<td><a href="https://doi.org/10.1108/JRIM-10-2020-0213">Im, Ju y Johnson (2021)</a> estudiaron la navegación con seguimiento ocular (90 participantes) y un segundo experimento en línea (121 participantes). La complejidad de la página influyó en la valoración de sus elementos. La atención al producto principal se mantuvo estable.</td>
+<td>Destacar la diferencia entre productos en cada tarjeta y dejar las especificaciones para quien abra la ficha.</td>
+</tr>
+</tbody>
+</table>
+<p>Revisamos estos trabajos después de construir el prototipo. Ninguno establece que tres sea el número óptimo ni evalúa Agentic Wallet. Además, decidimos separar dos permisos. Puedes dejar que el agente prepare el pedido y conservar en tu banco la decisión de pagar.</p>
+</details>
 <h2>Tu agente compara. Tú eliges. Tú autorizas.</h2>
-<p>En <strong>Octopus Labs</strong> construimos <strong>Agentic Wallet</strong> para el <a href="https://hackatonmexico.com/">Hackatón México 2026</a>. Conectamos una tienda de prueba al agente de IA que ya usas. Le dices qué necesitas, comparas las opciones y haces el pedido en el chat. La tienda te envía una solicitud CoDi a través de Pey. Solo tú autorizas el pago en tu banco.</p>
+<p>Le dices qué necesitas, comparas las opciones y haces el pedido en el chat. La tienda te envía una solicitud CoDi a través de Pey. Solo tú autorizas el pago en tu banco.</p>
 <p>La tienda de prueba tiene 30 productos repartidos entre libros, teclados y mouses. Cada producto cuesta $0.01 MXN durante el evento. El surtido y el envío son ficticios. Tu agente te muestra hasta tres opciones a la vez. Puedes pedirle otras, cambiar de idea o detenerte sin comprar.</p>
 <blockquote><p>«A mi mamá le encantan los misterios. ¿Qué libro podríamos leer juntos los domingos?»</p></blockquote>
 <p><img src="assets/libros.png" alt="Tres libros del catálogo, entre ellos Un caso cada domingo"></p>
@@ -1315,9 +1358,18 @@ body{background:#050d19;margin:0}article.markdown-body{max-width:880px;margin:0 
 <p><em>52 domingos</em> imagina cómo sería comprar en una librería por chat. El pago del corto es simulado.</p>
 <p><video aria-label="52 domingos, ficción y pago simulado" id="corto" controls playsinline preload="none" poster="assets/corto/portada.jpg" src="assets/corto/52-domingos.mp4"><track label="Español" kind="subtitles" srclang="es" src="data:text/vtt;charset=utf-8;base64,V0VCVlRUCgoxCjAwOjAwOjAwLjk1MCAtLT4gMDA6MDA6MDMuMjUxCsKhQXksIG1pam8hIEEgbcOtIG5vIG1lIGNvbXByZXMgbmFkYS4KCjIKMDA6MDA6MDQuMTkwIC0tPiAwMDowMDowNi41NDUKQ2FkYSBOYXZpZGFkIG1lIHBpZGUgbG8gbWlzbW8uCgozCjAwOjAwOjA2LjkyMCAtLT4gMDA6MDA6MDkuNDkzClkgY2FkYSBOYXZpZGFkLi4uIG1lIGxhIHBvbmUgbcOhcyBkaWbDrWNpbC4KCjQKMDA6MDA6MTAuNTQwIC0tPiAwMDowMDoxMy42MzgKVmVnYS4gRXN0YSBOYXZpZGFkIHF1aWVybyByZWdhbGFybGUgYWxnbyBhIG1pIG1hbcOhLgoKNQowMDowMDoxMy43NDAgLS0+IDAwOjAwOjE1LjExMQrCv1F1w6kgc2UgdGUgb2N1cnJlPwoKNgowMDowMDoxNS41MDAgLS0+IDAwOjAwOjE3LjkzMQrCv1RlIGFjdWVyZGFzIGRlIGxvIHF1ZSBtZSBjb250YXN0ZSBlbCBkb21pbmdvPwoKNwowMDowMDoxOC4yNTAgLS0+IDAwOjAwOjIwLjU3MApRdWUgYSB0dSBtYW3DoSBsZSBlbmNhbnRhIGxlZXIgbWlzdGVyaW9zLAoKOAowMDowMDoyMC41OTAgLS0+IDAwOjAwOjIyLjg4NQp5IHF1ZSBhZGl2aW5hIGFsIGN1bHBhYmxlIGEgbWVkaWEgcGVsw61jdWxhLgoKOQowMDowMDoyMy41NTAgLS0+IDAwOjAwOjI1LjcxNApUYW1iacOpbiBtZSBkaWppc3RlIHF1ZSBsYSBleHRyYcOxYXMuCgoxMAowMDowMDoyNi4wNjAgLS0+IDAwOjAwOjI4Ljc1OQrCv1kgc2kgbGUgcmVnYWxhcyBhbGdvIHF1ZSBwdWVkYW4gaGFjZXIganVudG9zPwoKMTEKMDA6MDA6MjkuNjcwIC0tPiAwMDowMDozMi42NTcKRW5jb250csOpIGVzdG9zIHRyZXMgbGlicm9zLiBZbyBlbGVnaXLDrWEgZWwgc2VndW5kby4KCjEyCjAwOjAwOjMzLjA4MCAtLT4gMDA6MDA6MzQuNzA4ClVuIGNhc28gY2FkYSBkb21pbmdvLgoKMTMKMDA6MDA6MzUuNTgwIC0tPiAwMDowMDozOC42NTAKQ2luY3VlbnRhIHkgZG9zIG1pc3Rlcmlvcy4gRGlleiBtaW51dG9zIHBvciBjYXNvLgoKMTQKMDA6MDA6MzguNjcwIC0tPiAwMDowMDo0MC42NjgKWSB1bmEgcGF1c2EgcGFyYSBjb21wYXJhciBzdXMgdGVvcsOtYXMuCgoxNQowMDowMDo0MS42NjAgLS0+IDAwOjAwOjQzLjQ2OArCoUVzZSEgU8OtLCBjb21wcmEgZWwgc2VndW5kby4KCjE2CjAwOjAwOjQ0LjU4MCAtLT4gMDA6MDA6NDcuMzYwCk1pIGFnZW50ZSB1c2EgZWwgY2F0w6Fsb2dvIGRlIGxhIGxpYnJlcsOtYS4KCjE3CjAwOjAwOjQ3LjM4MCAtLT4gMDA6MDA6NTEuMDQ0CkxhIHRpZW5kYSByZXNlcnZhIGVsIGltcG9ydGUgeSBsZSBwaWRlIGEgUGV5IHVuIGNvYnJvIHBvciBDb0RpLgoKMTgKMDA6MDA6NTEuMTkwIC0tPiAwMDowMDo1NC4yODgKUGFyYSBlc3RhIHBydWViYSwgc2ltdWxhbW9zIGVsIHBhZ28gZGUgdW4gY2VudGF2by4KCjE5CjAwOjAwOjU1LjA3MCAtLT4gMDA6MDA6NTguNjkyCkhhc3RhIGFxdcOtIGxsZWdhIFZlZ2EuIEVuIG1pIGJhbmNvLCBlbCBxdWUgYXV0b3JpemEgc295IHlvLgoKMjAKMDA6MDE6MDAuMTAwIC0tPiAwMDowMTowMS4xNDMKwr9ZYSBxdWVkw7M/CgoyMQowMDowMTowMS42NDAgLS0+IDAwOjAxOjAzLjk2OApMaXN0by4gTGEgdGllbmRhIGNvbmZpcm3DsyB0dSBwZWRpZG8uCgoyMgowMDowMTowNC4zMzAgLS0+IDAwOjAxOjA3LjAwMApMYSB0aWVuZGEgdmVyaWZpY2EgbGEgZmlybWEgZGUgUGV5IHkgZWwgaW1wb3J0ZS4KCjIzCjAwOjAxOjA3LjAyMCAtLT4gMDA6MDE6MDkuNTI2ClkgZW4gZWwgbWlzbW8gY2hhdCwgcmVjdXBlcm8gbWkgcmVjaWJvLgoKMjQKMDA6MDE6MDkuNzYwIC0tPiAwMDowMToxMi4wMjcKWSBlbnRvbmNlcyBzdXBlIHF1w6kgZXNjcmliaXJsZS4KCjI1CjAwOjAxOjEyLjgyMCAtLT4gMDA6MDE6MTUuMDIyCkRvbWluZ29zLCBhIGxhcyBzZWlzLiBUw7ogeSB5by4KCjI2CjAwOjAxOjE4LjMyMCAtLT4gMDA6MDE6MTkuODgxCsKhQXksIHlhIHPDqSBxdWnDqW4gZnVlIQoKMjcKMDA6MDE6MjAuMjUwIC0tPiAwMDowMToyMi43MzYKwqFNYSEgwqFBcGVuYXMgdmFtb3MgZW4gbGEgcHJpbWVyYSBww6FnaW5hIQoKMjgKMDA6MDE6MjMuODMwIC0tPiAwMDowMToyNS44MzUKQSBtaSBtYW3DoSBsZSBjb21wcsOpIHVuIGxpYnJvLgoKMjkKMDA6MDE6MjYuMTQwIC0tPiAwMDowMToyOC44MjIKTGUgcmVnYWzDqSBjaW5jdWVudGEgeSBkb3MgZG9taW5nb3MuCgozMAowMDowMToyOS44ODAgLS0+IDAwOjAxOjMzLjg3NArCv1kgc2kgbGEgcHLDs3hpbWEgZ2VuZXJhY2nDs24gZGUgdGllbmRhcyBubyB0dXZpZXJhIHDDoWdpbmEgd2ViPwoKMzEKMDA6MDE6MzQuODMwIC0tPiAwMDowMTozNy40ODgKVHUgYWdlbnRlIGNvbXBhcmEuIFTDuiBlbGlnZXMuIFTDuiBhdXRvcml6YXMuCg=="></video></p>
 <p><strong><a href="#corto">Ver el corto · 1 min 39 s</a></strong> · <a download="52-domingos.es.srt" href="assets/corto/52-domingos.es.srt">Subtítulos en español</a></p>
+<h2 id="pago-real">El futuro ya ocurrió. Costó un centavo.</h2>
+<video controls playsinline preload="metadata" aria-label="Demostración técnica de un pago real con CoDi" src="assets/prueba/codi.mp4#t=1"></video>
+<p><a href="https://youtu.be/HsCpH1Hl_gs">Ver en YouTube · 59 s sin audio</a> · <a href="#pedido">Ver el registro del chat</a></p>
+<p>La referencia <strong>9438870</strong> del comprobante de Banorte coincide con el folio <strong>OCT-9438870</strong> que ChatGPT devolvió antes y después del pago. El comprador autorizó <strong>$0.01 MXN real</strong> por el Logitech G305 a la <strong>cuenta de prueba de Pey</strong>.</p>
+<p>El video muestra primero la galería actual en simulación. Luego sigue una sola operación a través de las capturas de ChatGPT, el comprobante de Banorte y una consulta posterior al servidor. La autorización bancaria ocurrió fuera de cámara.</p>
 <h2>Qué puedes usar hoy</h2><p>Hoy puedes conectar tu agente al servicio alojado y probar una compra. Este repositorio incluye la guía de conexión, la presentación y las pruebas documentadas.</p><p>Después del hackatón queremos publicar un servidor MCP de referencia con un catálogo sustituible, un banco simulado y pruebas para que cada comercio pueda adaptarlo. El código del servidor y su licencia siguen pendientes de publicación.</p><p>La operación en producción y una futura red de comercios se gestionarán por separado. La demostración actual conecta una sola tienda.</p><h2>Una conexión, muchas tiendas</h2>
 <p>Hoy conectamos una tienda. Imagina que mañana pudieras decir «Vega, ponme el paquete de siempre» o «Encuéntrame unos audífonos por menos de mil pesos que lleguen el viernes».</p>
 <p>Tu agente ya conoce tus preferencias y tu presupuesto. <strong>¿Por qué tendrías que presentarte de nuevo en cada tienda?</strong></p>
+<blockquote>
+<p><strong>Durante décadas, optimizamos las tiendas para que las personas encontraran productos.</strong></p>
+<p><strong>Quizá sea momento de optimizar los productos para que los agentes encuentren lo que las personas necesitan.</strong></p>
+</blockquote>
 <p><strong><a href="#ARQUITECTURA">Cuatro herramientas MCP</a></strong> · <a href="#PRUEBAS">Qué probamos y dónde falló</a> · <a href="#GUIA">Guía de conexión</a></p>
 <hr>
 <p>Octopus Labs · Monterrey, México · Hackatón México 2026</p>
@@ -1643,4 +1695,49 @@ uv run --locked ruff format --check app tests
 <li>Comprueba modelo, folio, estado pagado, $0.01 gastados, $0.00 reservados y $999.99 disponibles. Consultar de nuevo debe conservar esos valores.</li>
 </ol>
 <p>Para cerrar la prueba oficial falta contrastar una sola operación con el abono de Pey, el evento firmado y el recibo del chat. También comprobaremos que el pedido y el saldo sobrevivan al reinicio del servicio.</p>
+<h2 id="experimento">Cómo sabremos si conviene mostrar tres opciones</h2>
+<p><strong>Estudio propuesto · Sin resultados todavía.</strong> Las 102 pruebas técnicas comprueban el funcionamiento del software. Para medir lo que cuesta elegir necesitamos observar a personas tomando decisiones.</p>
+<p>Imagina que buscas un teclado para jugar en un escritorio pequeño, quieres conservar las flechas y prefieres evitar cables. Podrías decidir en diez segundos y descubrir después que el teclado necesita un cable. Por eso mediremos tanto el esfuerzo como el cumplimiento de tus requisitos.</p>
+<table>
+<thead>
+<tr>
+<th>Grupo</th>
+<th>Qué verá cada participante</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A · Catálogo</td>
+<td>Una cuadrícula con los 30 productos y filtros por categoría.</td>
+</tr>
+<tr>
+<td>B · Agente con tres opciones</td>
+<td>Hasta tres opciones por turno, con la posibilidad de pedir más.</td>
+</tr>
+<tr>
+<td>C · Agente con cinco opciones</td>
+<td>La misma experiencia del grupo B, con hasta cinco opciones por turno.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>La comparación principal será entre B y C para quienes aún estén explorando.</strong> Así podremos estudiar el tamaño de cada tanda. Comparar A con B o C nos dirá cómo se comportan las experiencias completas, donde también cambian la interfaz y la ayuda del agente.</p>
+<details>
+<summary><strong>Protocolo propuesto y criterios para revisar la hipótesis</strong></summary>
+<ol>
+<li><strong>Antes de reclutar</strong>, fijaremos cómo identificar a quienes aún están explorando, el tamaño de la muestra, la diferencia mínima relevante en esfuerzo y el margen aceptable de pérdida de ajuste.</li>
+<li><strong>Asignaremos al azar</strong> a cada persona a un grupo. Cada persona indicará sus prioridades y cuánto sabe ya sobre lo que busca antes de ver el catálogo. Equilibraremos las tareas de libros, teclados y mouses. Todos tendrán el mismo inventario, precios, atributos y posibilidad de abandonar sin comprar. El ensayo será simulado, sin teléfonos ni pagos.</li>
+<li><strong>Entre B y C</strong> mantendremos el mismo modelo, instrucciones, orden de relevancia y criterio de recomendación. Solo variará el número de opciones por turno. Registraremos qué productos se mostraron y en qué orden.</li>
+<li><strong>Medida principal.</strong> Al elegir o abandonar, cada persona calificará el esfuerzo mental de 1 a 7. Mediremos también qué proporción de las prioridades declaradas cumple el producto elegido. Mediremos el tiempo hasta elegir o abandonar, el número de interacciones, la tasa de abandono, la satisfacción y la confianza.</li>
+<li><strong>Decisión.</strong> Estimaremos las diferencias entre grupos con intervalos de confianza del 95 %. Solo consideraremos respaldada la hipótesis si tres reduce el esfuerzo en una magnitud relevante y conserva el ajuste dentro del margen previsto. Revisaremos también si aumentan los abandonos. Si la evidencia resulta insuficiente, lo diremos.</li>
+</ol>
+<p>Si cinco opciones funcionan mejor para quienes saben exactamente qué buscan, probaríamos una selección que se adapte a esa certeza. Si una persona ya pidió un modelo concreto, ¿para qué obligarla a comparar?</p>
+</details>
+<h2 id="referencias">Referencias</h2>
+<ol>
+<li>Häubl, G. y Trifts, V. (2000). <a href="https://doi.org/10.1287/mksc.19.1.4.15178">Consumer Decision Making in Online Shopping Environments: The Effects of Interactive Decision Aids</a>. <em>Marketing Science</em>, 19(1), 4–21.</li>
+<li>Scheibehenne, B., Greifeneder, R. y Todd, P. M. (2010). <a href="https://doi.org/10.1086/651235">Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload</a>. <em>Journal of Consumer Research</em>, 37(3), 409–425.</li>
+<li>Chernev, A., Böckenholt, U. y Goodman, J. (2015). <a href="https://doi.org/10.1016/j.jcps.2014.08.002">Choice Overload: A Conceptual Review and Meta-Analysis</a>. <em>Journal of Consumer Psychology</em>, 25(2), 333–358. <a href="https://chernev.com/wp-content/uploads/2017/02/ChoiceOverload_JCP_2015.pdf">Texto completo en PDF</a>.</li>
+<li>Im, H., Ju, H. W. y Johnson, K. K. P. (2021). <a href="https://doi.org/10.1108/JRIM-10-2020-0213">Beyond Visual Clutter: The Interplay Among Products, Advertisements, and the Overall Webpage</a>. <em>Journal of Research in Interactive Marketing</em>, 15(4), 804–821.</li>
+<li>INEGI (18 de febrero de 2026). <a href="https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/vabcoel/vabcoel2024_CP.pdf">Valor Agregado Bruto del Comercio Electrónico 2024</a>. Comunicado de prensa 9/26. Resultados preliminares.</li>
+</ol>
 <footer><a href="#README">Volver a la portada ↑</a></footer></article></body></html>

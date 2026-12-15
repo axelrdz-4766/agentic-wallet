@@ -14,11 +14,41 @@ Tu agente recuerda que a ella le encanta adivinar al culpable a media película.
 
 Hasta ahora, tú ibas a la tienda. **¿Y si la tienda llegara a tu conversación?**
 
-**[Probar sin dinero](https://agentic-wallet-demo.up.railway.app/conectar)** · [Conectar desde Codex](#conectar-desde-codex) · [Ver 52 domingos](#52-domingos) · [Pago en el chat](#un-centavo-un-solo-gasto) · [CoDi del evento](#codi-del-evento) · [Arquitectura](#arquitectura) · [Pruebas](#pruebas)
+**Agentic Wallet** conecta una tienda con tu agente de IA mediante MCP. Tú autorizas el pago con CoDi desde tu banco. Un proyecto de **Octopus Labs** para el [Hackatón México 2026](https://hackatonmexico.com/).
+
+**[Probar sin dinero](https://agentic-wallet-demo.up.railway.app/conectar)** · [Ver el pago real](#pago-real) · [Ver 52 domingos](#52-domingos) · [Conectar desde Codex](#conectar-desde-codex) · [CoDi del evento](#codi-del-evento) · [Arquitectura](#arquitectura) · [Pruebas](#pruebas)
+
+## ¿Cuánto esfuerzo debería costarte elegir?
+
+En una librería puedes decir «a mi mamá le encanta resolver misterios» y dejar que el librero te haga una buena pregunta. Frente a un buscador, te toca traducir esa misma idea a palabras clave, géneros y filtros.
+
+En México, el comercio electrónico de bienes y servicios representó el **6.9 % del PIB en 2024**. Su valor agregado alcanzó 2.31 billones de pesos a precios corrientes y creció **7.1 % en términos reales** frente a 2023, según el [INEGI](https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/vabcoel/vabcoel2024_CP.pdf). ¿Cuánto del trabajo de buscar y comparar podemos delegar?
+
+### ¿Por qué tres?
+
+La primera versión mostraba tres mouses porque eran todo el catálogo. Cuando llegamos a 30 productos, mantuvimos hasta tres por turno. Puedes recorrer los diez artículos de cada categoría diciendo «enséñame otros tres» o cambiar el criterio a mitad de la búsqueda con «mejor uno que podamos leer juntos».
+
+**Nuestra hipótesis, pendiente de validación.** Si aún no sabes exactamente qué quieres, comparar tres opciones por turno en lugar de cinco podría requerir menos esfuerzo mental y ayudarte a elegir algo que se ajuste igual de bien a tus preferencias. En ambos casos, el agente explica su recomendación y puedes pedir más opciones.
+
+[Cómo pondremos a prueba esta hipótesis](#experimento) · [Artículos y datos originales](#referencias)
+
+<details>
+<summary><strong>Qué encontramos en la literatura y qué decidimos construir</strong></summary>
+
+| Pregunta | Qué encontraron otros investigadores | Nuestra decisión de diseño |
+| --- | --- | --- |
+| ¿Más opciones siempre dificultan elegir? | [Scheibehenne, Greifeneder y Todd (2010)](https://doi.org/10.1086/651235) analizaron 50 experimentos con 5,036 participantes. El efecto promedio fue casi nulo, con diferencias importantes entre estudios. | Mostrar una selección inicial y conservar el acceso al resto del catálogo. |
+| ¿Cuándo pesa más la elección? | [Chernev, Böckenholt y Goodman (2015)](https://chernev.com/wp-content/uploads/2017/02/ChoiceOverload_JCP_2015.pdf) reunieron 99 observaciones de 7,202 participantes. Importaban la complejidad de las opciones, la dificultad de la tarea, la incertidumbre sobre las preferencias y el objetivo de la persona. | Usar las preferencias que el comprador ya expresó y aclarar las ambigüedades antes de crear un pedido. |
+| ¿Puede ayudar un agente? | En una tienda simulada, [Häubl y Trifts (2000)](https://doi.org/10.1287/mksc.19.1.4.15178) observaron que una herramienta de recomendación redujo el esfuerzo de búsqueda y mejoró la calidad de las decisiones. | Filtrar primero y explicar después qué característica hace que una opción encaje mejor. |
+| ¿Qué cambia al llenar la pantalla? | [Im, Ju y Johnson (2021)](https://doi.org/10.1108/JRIM-10-2020-0213) estudiaron la navegación con seguimiento ocular (90 participantes) y un segundo experimento en línea (121 participantes). La complejidad de la página influyó en la valoración de sus elementos. La atención al producto principal se mantuvo estable. | Destacar la diferencia entre productos en cada tarjeta y dejar las especificaciones para quien abra la ficha. |
+
+Revisamos estos trabajos después de construir el prototipo. Ninguno establece que tres sea el número óptimo ni evalúa Agentic Wallet. Además, decidimos separar dos permisos. Puedes dejar que el agente prepare el pedido y conservar en tu banco la decisión de pagar.
+
+</details>
 
 ## Tu agente compara. Tú eliges. Tú autorizas.
 
-En **Octopus Labs** construimos **Agentic Wallet** para el [Hackatón México 2026](https://hackatonmexico.com/). Conectamos una tienda de prueba al agente de IA que ya usas. Le dices qué necesitas, comparas las opciones y haces el pedido en el chat. La tienda te envía una solicitud CoDi a través de Pey. Solo tú autorizas el pago en tu banco.
+Le dices qué necesitas, comparas las opciones y haces el pedido en el chat. La tienda te envía una solicitud CoDi a través de Pey. Solo tú autorizas el pago en tu banco.
 
 La tienda de prueba tiene 30 productos repartidos entre libros, teclados y mouses. Cada producto cuesta $0.01 MXN durante el evento. El surtido y el envío son ficticios. Tu agente te muestra hasta tres opciones a la vez. Puedes pedirle otras, cambiar de idea o detenerte sin comprar.
 
@@ -68,9 +98,21 @@ Tu agente consulta el pedido y te devuelve el **mismo folio**, su estado y el sa
 
 **[▶ Ver con sonido en YouTube · 1 min 39 s](https://youtu.be/-y5WBydgbUk)** · [Subtítulos en español](assets/corto/52-domingos.es.srt)
 
-## Un centavo, un solo gasto
+<a name="pago-real"></a>
+<a name="un-centavo-un-solo-gasto"></a>
 
-En el ensayo inicial pedimos el Logitech G305 en ChatGPT. El comprador pagó **$0.01 MXN real** en Banorte a la **cuenta de prueba de Pey**. Antes de la aprobación, la tienda reservó el centavo y devolvió el folio **OCT-9438870**.
+## El futuro ya ocurrió. Costó un centavo.
+
+[![Demostración técnica. El pedido pasa de pendiente a pagado y el servidor conserva el mismo folio.](assets/prueba/codi.webp)](https://youtu.be/HsCpH1Hl_gs)
+
+**[▶ Ver la demostración técnica en YouTube · 59 s · sin audio](https://youtu.be/HsCpH1Hl_gs)**
+
+La referencia **9438870** del comprobante de Banorte coincide con el folio **OCT-9438870** que ChatGPT devolvió antes y después del pago. El comprador autorizó **$0.01 MXN real** por el Logitech G305 a la **cuenta de prueba de Pey**.
+
+El video muestra primero la galería actual en simulación. Luego sigue una sola operación a través de las capturas de ChatGPT, el comprobante de Banorte y una consulta posterior al servidor. La autorización bancaria ocurrió fuera de cámara.
+
+<details>
+<summary><strong>Seguir el folio en las capturas originales de ChatGPT</strong></summary>
 
 ![El chat muestra un solo aviso CoDi por $0.01 MXN y el folio OCT-9438870 pendiente.](assets/prueba/pendiente.jpg)
 
@@ -78,8 +120,7 @@ Tras la autorización, la tienda verificó la notificación firmada de Pey. Preg
 
 ![El chat recupera el mismo Logitech y el folio OCT-9438870 pagado, con $0.01 gastados, $0.00 reservados y $999.99 disponibles.](assets/prueba/pagado.jpg)
 
-<details>
-<summary><strong>Ver el registro del chat aquí · 32 s sin audio</strong></summary>
+**Registro del chat · 32 s sin audio**
 
 ![Registro del chat en cuatro momentos. El comprador compara, consulta su límite, pide el Logitech y recupera el mismo folio pagado.](assets/prueba/compra.webp)
 
@@ -309,6 +350,35 @@ Estas observaciones corresponden a las cuentas y configuraciones ensayadas. El n
 
 </details>
 
+<a name="experimento"></a>
+
+## Cómo sabremos si conviene mostrar tres opciones
+
+**Estudio propuesto · Sin resultados todavía.** Las 102 pruebas técnicas comprueban el funcionamiento del software. Para medir lo que cuesta elegir necesitamos observar a personas tomando decisiones.
+
+Imagina que buscas un teclado para jugar en un escritorio pequeño, quieres conservar las flechas y prefieres evitar cables. Podrías decidir en diez segundos y descubrir después que el teclado necesita un cable. Por eso mediremos tanto el esfuerzo como el cumplimiento de tus requisitos.
+
+| Grupo | Qué verá cada participante |
+| --- | --- |
+| A · Catálogo | Una cuadrícula con los 30 productos y filtros por categoría. |
+| B · Agente con tres opciones | Hasta tres opciones por turno, con la posibilidad de pedir más. |
+| C · Agente con cinco opciones | La misma experiencia del grupo B, con hasta cinco opciones por turno. |
+
+**La comparación principal será entre B y C para quienes aún estén explorando.** Así podremos estudiar el tamaño de cada tanda. Comparar A con B o C nos dirá cómo se comportan las experiencias completas, donde también cambian la interfaz y la ayuda del agente.
+
+<details>
+<summary><strong>Protocolo propuesto y criterios para revisar la hipótesis</strong></summary>
+
+1. **Antes de reclutar**, fijaremos cómo identificar a quienes aún están explorando, el tamaño de la muestra, la diferencia mínima relevante en esfuerzo y el margen aceptable de pérdida de ajuste.
+2. **Asignaremos al azar** a cada persona a un grupo. Cada persona indicará sus prioridades y cuánto sabe ya sobre lo que busca antes de ver el catálogo. Equilibraremos las tareas de libros, teclados y mouses. Todos tendrán el mismo inventario, precios, atributos y posibilidad de abandonar sin comprar. El ensayo será simulado, sin teléfonos ni pagos.
+3. **Entre B y C** mantendremos el mismo modelo, instrucciones, orden de relevancia y criterio de recomendación. Solo variará el número de opciones por turno. Registraremos qué productos se mostraron y en qué orden.
+4. **Medida principal.** Al elegir o abandonar, cada persona calificará el esfuerzo mental de 1 a 7. Mediremos también qué proporción de las prioridades declaradas cumple el producto elegido. Mediremos el tiempo hasta elegir o abandonar, el número de interacciones, la tasa de abandono, la satisfacción y la confianza.
+5. **Decisión.** Estimaremos las diferencias entre grupos con intervalos de confianza del 95 %. Solo consideraremos respaldada la hipótesis si tres reduce el esfuerzo en una magnitud relevante y conserva el ajuste dentro del margen previsto. Revisaremos también si aumentan los abandonos. Si la evidencia resulta insuficiente, lo diremos.
+
+Si cinco opciones funcionan mejor para quienes saben exactamente qué buscan, probaríamos una selección que se adapte a esa certeza. Si una persona ya pidió un modelo concreto, ¿para qué obligarla a comparar?
+
+</details>
+
 ## Qué puedes usar hoy
 
 Hoy puedes conectar tu agente al servicio alojado y probar una compra. Este repositorio incluye la guía de conexión, la presentación y las pruebas documentadas.
@@ -323,7 +393,19 @@ Hoy conectamos una tienda. Imagina que mañana pudieras decir «Vega, ponme el p
 
 Tu agente ya conoce tus preferencias y tu presupuesto. **¿Por qué tendrías que presentarte de nuevo en cada tienda?**
 
+> **Durante décadas, optimizamos las tiendas para que las personas encontraran productos.**
+>
+> **Quizá sea momento de optimizar los productos para que los agentes encuentren lo que las personas necesitan.**
+
 ---
+
+## Referencias
+
+1. Häubl, G. y Trifts, V. (2000). [Consumer Decision Making in Online Shopping Environments: The Effects of Interactive Decision Aids](https://doi.org/10.1287/mksc.19.1.4.15178). *Marketing Science*, 19(1), 4–21.
+2. Scheibehenne, B., Greifeneder, R. y Todd, P. M. (2010). [Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload](https://doi.org/10.1086/651235). *Journal of Consumer Research*, 37(3), 409–425.
+3. Chernev, A., Böckenholt, U. y Goodman, J. (2015). [Choice Overload: A Conceptual Review and Meta-Analysis](https://doi.org/10.1016/j.jcps.2014.08.002). *Journal of Consumer Psychology*, 25(2), 333–358. [Texto completo en PDF](https://chernev.com/wp-content/uploads/2017/02/ChoiceOverload_JCP_2015.pdf).
+4. Im, H., Ju, H. W. y Johnson, K. K. P. (2021). [Beyond Visual Clutter: The Interplay Among Products, Advertisements, and the Overall Webpage](https://doi.org/10.1108/JRIM-10-2020-0213). *Journal of Research in Interactive Marketing*, 15(4), 804–821.
+5. INEGI (18 de febrero de 2026). [Valor Agregado Bruto del Comercio Electrónico 2024](https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/vabcoel/vabcoel2024_CP.pdf). Comunicado de prensa 9/26. Resultados preliminares.
 
 **Octopus Labs** · Monterrey, México · Hackatón México 2026
 
