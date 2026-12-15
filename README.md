@@ -106,7 +106,7 @@ Falta comprobarlo con compradores. [Consulta el experimento propuesto y las refe
 
 **[▶ Ver la demostración técnica en YouTube · 59 s · sin audio](https://youtu.be/HsCpH1Hl_gs)**
 
-La referencia **9438870** del comprobante de Banorte coincide con el folio **OCT-9438870** que ChatGPT devolvió antes y después del pago. El comprador autorizó **$0.01 MXN real** por el Logitech G305 a la **cuenta de prueba de Pey**.
+**Pago real por CoDi verificado de principio a fin.** El comprador autorizó $0.01 MXN en Banorte por el Logitech G305. El dinero se envió a la cuenta de prueba de Pey. La referencia **9438870** del comprobante coincide con el pedido **OCT-9438870**, que pasó de pendiente a pagado en el mismo chat.
 
 El video muestra primero la galería actual en simulación. Luego sigue una sola operación a través de las capturas de ChatGPT, el comprobante de Banorte y una consulta posterior al servidor. La autorización bancaria ocurrió fuera de cámara.
 
@@ -134,8 +134,6 @@ Estas capturas del prototipo inicial muestran los precios de esa versión. La ap
 | Pago confirmado | $0.00 | $0.01 | $999.99 |
 
 Todos los importes están en MXN. **El disponible es idéntico antes y después del pago.** La reserva ya había descontado el centavo. Por eso consultamos el estado del pedido. Tras reiniciar Railway, persistieron un recibo y un gasto.
-
-**Cuenta oficial del evento** · El recorrido anterior corresponde a la cuenta de prueba. El abono en la cuenta oficial sigue pendiente de verificación.
 
 ## Probar Agentic Wallet
 
@@ -285,8 +283,8 @@ La demostración usa una tienda y 30 productos. El precio del evento es simbóli
 | --- | --- |
 | [52 domingos](#52-domingos) | La segunda oferta del catálogo local produjo un solo pedido al repetir la solicitud y el evento de pago. El banco era simulado. |
 | [Simulación pública](#prueba-sin-dinero) | Desde Codex CLI elegimos el segundo libro, Un caso cada domingo. El presupuesto quedó en $999.99 MXN. Falta medir el recorrido de un visitante sin ayuda. |
-| [Cuenta de prueba de Pey](#un-centavo-un-solo-gasto) | Un comprador autorizó $0.01 MXN real en Banorte. El chat recuperó el pedido pagado. |
-| [Cuenta oficial del evento](#codi-del-evento) | El servicio está configurado en modo `pey`. Falta comprobar el abono de un comprador externo y la conciliación del mismo folio. |
+| [Cuenta de prueba de Pey](#un-centavo-un-solo-gasto) | La tienda verificó el evento firmado de Pey y confirmó el pago real de $0.01 MXN. Tras reiniciar Railway, el mismo folio conservó un solo gasto. |
+| [Cuenta oficial del evento](#codi-del-evento) | El servicio usa el mismo flujo CoDi con otra cuenta receptora. Aún falta verificar un abono en esa cuenta y conciliarlo con el folio del chat. |
 
 En la revisión `da07830` del servidor pasaron **101 pruebas en Python y una en Node.js**. Ruff aprobó el análisis y el formato de 31 archivos. Usamos Python 3.13.9 y Node.js 24.21.0. Starlette emitió una advertencia de obsolescencia sobre el uso de HTTPX con TestClient.
 
@@ -328,8 +326,6 @@ uv run --locked ruff format --check app tests
 2. Pide tres opciones de una categoría. Verifica que «enséñame el segundo» abra su ficha sin reservar dinero.
 3. Pide comprar ese modelo en simulación. Guarda el folio y consulta «¿Quedó?» en el mismo chat.
 4. Comprueba modelo, folio, estado pagado, $0.01 gastados, $0.00 reservados y $999.99 disponibles. Consultar de nuevo debe conservar esos valores.
-
-Para cerrar la prueba oficial falta contrastar una sola operación con el abono de Pey, el evento firmado y el recibo del chat. También comprobaremos que el pedido y el saldo sobrevivan al reinicio del servicio.
 
 </details>
 
