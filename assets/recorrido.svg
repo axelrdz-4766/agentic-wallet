@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="632" viewBox="0 0 1080 632" role="img" aria-labelledby="title desc">
+  <title id="title">El pedido vuelve al chat</title>
+  <desc id="desc">El agente envía la oferta. La tienda reserva un centavo y solicita el aviso a Pey. Tú decides en tu banco. El comercio verifica el evento y devuelve el mismo folio al consultar.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#08192e"/><stop offset="1" stop-color="#030711"/>
+    </linearGradient>
+    <g id="dot"><circle r="8" stroke="#060f1e" stroke-width="3"/></g>
+    <path id="arrow" d="M0 0L-17-9V9Z"/>
+  </defs>
+  <rect width="1080" height="632" rx="26" fill="url(#bg)"/>
+  <g fill="none" stroke="#b2f477" stroke-width="1.2" opacity=".14">
+    <path d="M0 514Q115 656 406 632 M0 537Q115 670 396 642 M0 560Q115 683 386 652"/>
+    <path d="M760 0Q987 0 1080 169 M790 0Q996-12 1080 137 M820 0Q999-18 1080 105"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="27" fill="#f2f9ff" text-anchor="middle">
+    <g fill="#b2f477">
+      <g transform="translate(154 68)"><path d="M-24-21H24Q30-21 30-15V12Q30 19 24 19H-10L-25 29V19Q-30 19-30 12V-15Q-30-21-24-21Z" stroke="#b2f477" stroke-width="3.8" fill="none"/><circle cx="-13" r="3.5"/><circle r="3.5"/><circle cx="13" r="3.5"/></g>
+      <g transform="translate(540 68)" fill="none" stroke="#b2f477" stroke-linejoin="round" stroke-width="3.8">
+        <path d="M-26-3L-20-20H20L26-3M-21 3V21H21V3M-5 21V7H6V21M-26-3Q-18 12-9-3Q0 12 9-3Q17 12 26-3"/>
+      </g>
+      <g transform="translate(926 68)" stroke="#b2f477" stroke-width="3.8" fill="none">
+        <rect x="-16" y="-24" width="32" height="48" rx="6"/>
+        <path d="M-8-1L-2 5L9-7M-5 17H5" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+    </g>
+    <g font-weight="bold" font-size="32">
+      <text x="154" y="139">Tu agente</text><text x="540" y="139">La tienda</text><text x="926" y="139">Pey y tu banco</text>
+    </g>
+    <path stroke="#5280a5" stroke-width="2.2" stroke-dasharray="4 7" d="M154 175V570M540 175V570M926 175V570"/>
+    <g fill="#85ddff">
+      <use href="#dot" x="154" y="222"/><use href="#dot" x="540" y="300"/>
+      <path stroke="#85ddff" stroke-width="3" d="M154 222H525M540 300H911"/>
+      <use href="#arrow" x="534" y="222"/><use href="#arrow" x="920" y="300"/>
+    </g>
+    <text x="347" y="201">Oferta elegida</text>
+    <text x="733" y="279">Solicitud CoDi</text>
+    <rect x="187" y="334" width="706" height="76" rx="38" fill="#cbfc80"/>
+    <text x="540" y="382" font-size="31" font-weight="bold" fill="#051329">Tú autorizas $0.01 MXN en tu banco</text>
+    <g fill="#bff683">
+      <use href="#dot" x="926" y="478"/><use href="#dot" x="540" y="556"/>
+      <path stroke="#bff683" stroke-width="3" d="M926 478H555M540 556H169"/>
+      <use href="#arrow" transform="translate(546 478) rotate(180)"/>
+      <use href="#arrow" transform="translate(160 556) rotate(180)"/>
+    </g>
+    <text x="733" y="458">Evento firmado de Pey</text>
+    <text x="347" y="536">Recibo al consultar</text>
+  </g>
+</svg>

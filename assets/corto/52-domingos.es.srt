@@ -1,0 +1,123 @@
+1
+00:00:00,950 --> 00:00:03,251
+¡Ay, mijo! A mí no me compres nada.
+
+2
+00:00:04,190 --> 00:00:06,545
+Cada Navidad me pide lo mismo.
+
+3
+00:00:06,920 --> 00:00:09,493
+Y cada Navidad... me la pone más difícil.
+
+4
+00:00:10,540 --> 00:00:13,638
+Vega. Esta Navidad quiero regalarle algo a mi mamá.
+
+5
+00:00:13,740 --> 00:00:15,111
+¿Qué se te ocurre?
+
+6
+00:00:15,500 --> 00:00:17,931
+¿Te acuerdas de lo que me contaste el domingo?
+
+7
+00:00:18,250 --> 00:00:20,570
+Que a tu mamá le encanta leer misterios,
+
+8
+00:00:20,590 --> 00:00:22,885
+y que adivina al culpable a media película.
+
+9
+00:00:23,550 --> 00:00:25,714
+También me dijiste que la extrañas.
+
+10
+00:00:26,060 --> 00:00:28,759
+¿Y si le regalas algo que puedan hacer juntos?
+
+11
+00:00:29,670 --> 00:00:32,657
+Encontré estos tres libros. Yo elegiría el segundo.
+
+12
+00:00:33,080 --> 00:00:34,708
+Un caso cada domingo.
+
+13
+00:00:35,580 --> 00:00:38,650
+Cincuenta y dos misterios. Diez minutos por caso.
+
+14
+00:00:38,670 --> 00:00:40,668
+Y una pausa para comparar sus teorías.
+
+15
+00:00:41,660 --> 00:00:43,468
+¡Ese! Sí, compra el segundo.
+
+16
+00:00:44,580 --> 00:00:47,360
+Mi agente usa el catálogo de la librería.
+
+17
+00:00:47,380 --> 00:00:51,044
+La tienda reserva el importe y le pide a Pey un cobro por CoDi.
+
+18
+00:00:51,190 --> 00:00:54,288
+Para esta prueba, simulamos el pago de un centavo.
+
+19
+00:00:55,070 --> 00:00:58,692
+Hasta aquí llega Vega. En mi banco, el que autoriza soy yo.
+
+20
+00:01:00,100 --> 00:01:01,143
+¿Ya quedó?
+
+21
+00:01:01,640 --> 00:01:03,968
+Listo. La tienda confirmó tu pedido.
+
+22
+00:01:04,330 --> 00:01:07,000
+La tienda verifica la firma de Pey y el importe.
+
+23
+00:01:07,020 --> 00:01:09,526
+Y en el mismo chat, recupero mi recibo.
+
+24
+00:01:09,760 --> 00:01:12,027
+Y entonces supe qué escribirle.
+
+25
+00:01:12,820 --> 00:01:15,022
+Domingos, a las seis. Tú y yo.
+
+26
+00:01:18,320 --> 00:01:19,881
+¡Ay, ya sé quién fue!
+
+27
+00:01:20,250 --> 00:01:22,736
+¡Ma! ¡Apenas vamos en la primera página!
+
+28
+00:01:23,830 --> 00:01:25,835
+A mi mamá le compré un libro.
+
+29
+00:01:26,140 --> 00:01:28,822
+Le regalé cincuenta y dos domingos.
+
+30
+00:01:29,880 --> 00:01:33,874
+¿Y si la próxima generación de tiendas no tuviera página web?
+
+31
+00:01:34,830 --> 00:01:37,488
+Tu agente compara. Tú eliges. Tú autorizas.
