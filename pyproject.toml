@@ -1,0 +1,15 @@
+[project]
+name = "agentic-wallet-mcp"
+version = "0.1.0"
+license = "Apache-2.0"
+requires-python = ">=3.12"
+dependencies = ["mcp>=1.30,<2", "pydantic>=2.11,<3"]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "ruff>=0.17,<0.18"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 110

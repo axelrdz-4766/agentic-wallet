@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="es-MX">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo · Agentic Wallet</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --ink: #17231f; --muted: #53625b; --line: #dedfdd; --paper: #fff;
+    --green: #11634c; --mint: #daf6e8;
+    font: 14px/1.4 system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #f2f6f3; --muted: #bcc6c0; --line: #424945; --paper: #212523;
+            --green: #99ecc9; --mint: #174035 }
+  }
+  * { box-sizing: border-box }
+  body { margin: 0; color: var(--ink) }
+  main { padding: 5px; max-width: 900px; margin: auto }
+  header, .identity, .price, .stock, footer { display: flex; align-items: center; gap: 6px }
+  header { justify-content: space-between; margin: 2px 0 13px }
+  .identity { font-weight: 660; letter-spacing: -.035em; font-size: 17px }
+  .identity svg { color: var(--green) }
+  .mode, .pick { border-radius: 25px; font-weight: 600; font-size: 12px; padding: 4px 10px }
+  .mode { background: var(--mint); color: var(--green) }
+  section { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px }
+  button { border: none; padding: 0; cursor: pointer; color: inherit; background: none; font: inherit; text-align: left }
+  button:focus-visible { outline: 3px solid var(--green); outline-offset: 1px }
+  .card { display: flex; flex-direction: column; overflow: hidden; border-radius: 18px;
+          background: var(--paper); border: 1px solid var(--line) }
+  button.card:hover, .best { border-color: var(--green) }
+  .photo { position: relative; display: grid; place-items: center; width: 100%;
+           height: clamp(157px,26vw,220px); overflow: hidden; color: #192624; isolation: isolate;
+           background: radial-gradient(ellipse at 60% 28%, var(--glow), var(--shade)) }
+  .photo:before, .photo:after { content:""; position:absolute; width: 119%; height: 46%;
+           border: 1px solid #ffffffa1; border-radius: 50%; transform: rotate(-33deg); z-index:-1 }
+  .photo:after { width: 149%; height: 62% }
+  .card { --turn:-7deg; --scale:.84; --glow:#fff8eb; --shade:#f4d4bc }
+  .card:nth-child(2) { --glow:#effff8; --shade:#b7e4d7; --turn:5deg }
+  .card:nth-child(3) { --glow:#f6f2ff; --shade:#d7ccfa; --turn:-5deg }
+  [data-sku="logitech-g305"] { --glow:#f6f2ff; --shade:#d7ccfa; --scale:1.02; --turn:17deg }
+  [data-sku="razer-deathadder-v3"] { --glow:#effff8; --shade:#b7e4d7; --scale:.86; --turn:15deg }
+  [data-sku="hyperx-pulsefire-haste-2"] { --glow:#fffbf7; --shade:#ffdcbd; --scale:.91; --turn:0deg }
+  img { position:absolute; width:100%; height:100%; object-fit: contain; transform: rotate(var(--turn)) scale(var(--scale));
+        filter: drop-shadow(4px 7px 6px #20203326) }
+  [data-sku="hyperx-pulsefire-haste-2"] img { mix-blend-mode: multiply; filter:none }
+  [data-sku] .photo.art img { mix-blend-mode:normal; filter:drop-shadow(4px 7px 6px #20203330); }
+  .photo.art { --scale:.96; }
+  @media (prefers-reduced-motion: no-preference) {
+    img { transition: transform .22s }
+    button:hover img { transform: rotate(0) scale(calc(var(--scale) * 1.08)) }
+  }
+  .best img { top:-4% }
+  .num, .zoom { position: absolute; top:10px; display:grid; place-items:center; width:27px; height:27px;
+                border-radius:50%; background: #ffffffe0; font-size:13px; font-weight:650 }
+  .num { left:10px }
+  .zoom { right:10px }
+  .pick { position:absolute; bottom:9px; background:#143f34; color:white }
+  .missing { padding: 32px 10px; text-align:center; font-size:13px }
+  .info { padding: 13px; display:flex; flex-direction:column; flex:1; width:100% }
+  .brand { color:var(--muted); font: 650 11px/1.4 system-ui; letter-spacing:.11em; text-transform:uppercase }
+  .model { margin: 2px 0 6px; font-size: clamp(16px,2.5vw,19px); line-height:1.18; letter-spacing:-.04em; font-weight:680 }
+  .summary, .stock, footer { font-size:13px; color: var(--muted) }
+  .summary { margin-bottom:auto; text-wrap:pretty }
+  .price { margin: 13px 0 3px; line-height:1.2; letter-spacing:-.025em; font-size:19px; font-weight:670; align-items:baseline }
+  .unit { font-weight:500; font-size:11px; color:var(--muted); letter-spacing:0 }
+  .stock { font-size:12px }
+  .stock:before { content:""; width:6px; height:6px; background:var(--green); border-radius:50% }
+  .warn:before { background:#c37a28 }
+  footer { justify-content:center; padding-top:11px; text-align:center }
+  .detail { display:grid; grid-template-columns: 42% 1fr; align-items:stretch }
+  .detail .photo { height:auto; min-height:224px }
+  .detail .info { padding:19px }
+  .detail .model { font-size:22px }
+  ul { padding-left:17px; margin: 10px 0 0; font-size:13px }
+  li+li { margin-top:3px }
+  .back { color:var(--green); font-size:14px; font-weight:600; padding:4px }
+  @media(max-width:539px) {
+    section { grid-template-columns: 1fr; gap:7px }
+    .card { display:grid; grid-template-columns: 35% 1fr; border-radius:14px }
+    .photo { height:auto; min-height:120px }
+    .num { left:5px; top:5px; height:21px; width:21px; font-size:11px }
+    .zoom { display:none }
+    .info { padding:9px 11px }
+    .price { margin:5px 0 1px; font-size:17px }
+    .pick { bottom:5px; padding:2px 6px; font-size:10px }
+    .missing { font-size:11px; padding: 28px 6px }
+    .brand { font-size:10px }
+    .model { margin: 1px 0 3px; font-size:16px }
+    .detail { grid-template-columns:1fr }
+    .detail .photo { min-height:178px }
+    .detail .info { padding:13px }
+    .detail .model { font-size:19px }
+    .detail ul { margin-bottom:5px }
+    .identity { font-size:15px }
+    .mode { padding:4px 8px; font-size:11px }
+    footer { font-size:12px }
+  }
+</style>
+<main aria-label="Catálogo de Agentic Wallet" aria-live="polite"></main>
+<template id="mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="6"/><path d="M12 6v4"/></svg></template>
+<template id="zoom"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M10 7v6M7 10h6M15 15l6 6"/></svg></template>
+<script>
+  const root = document.querySelector('main');
+  const catalog = __SOURCES__;
+  const money = new Intl.NumberFormat('es-MX',{style:'currency',currency:'MXN'});
+  const icon = name => document.getElementById(name).content.cloneNode(true);
+  let items = [], photos = {}, active = null, enabled = false;
+  function el(tag, cls, text) {
+    const node = document.createElement(tag);
+    node.className = cls;
+    if (text != null) node.textContent = text;
+    return node;
+  }
+  function picture(item) {
+    const box = el('span','photo');
+    const sku = item.oferta_id;
+    const url = enabled && Object.hasOwn(catalog,sku) && catalog[sku];
+    const data = photos[sku];
+    const missing = () => box.prepend(el('span','missing',item.foto_alt));
+    if (url) {
+      if (url.startsWith("data:image/svg")) box.classList.add("art");
+      const img = new Image();
+      img.alt = item.foto_alt;
+      img.referrerPolicy = 'no-referrer';
+      img.onerror = () => {
+        if (img.src !== url) img.src = url;
+        else { img.remove(); missing(); }
+      };
+      img.src = /^data:image\/(png|jpeg);base64,/.test(data) ? data : url;
+      box.append(img);
+    } else missing();
+    if (!active) {
+      const zoom = el('span','zoom');
+      zoom.append(icon('zoom'));
+      box.append(el('span','num',item.posicion),zoom);
+      if (item.coincide && item.stock && item.dentro_del_limite) box.append(el('span','pick','Recomendado'));
+    }
+    return box;
+  }
+  function card(item) {
+    const best = item.coincide && item.stock && item.dentro_del_limite;
+    const box = el(active ? 'article' : 'button', 'card' + (active ? ' detail' : best ? ' best' : ''));
+    box.dataset.sku = item.oferta_id;
+    if (!active) {
+      box.type = 'button';
+      box.onclick = () => { active = item; render(); root.querySelector('.back').focus({preventScroll:true}); };
+    }
+    const info = el(active ? 'div' : 'span','info');
+    const [brand,...model] = item.categoria === 'libros' ? ['Octopus · Libros',item.nombre] : item.nombre.split(' ');
+    info.append(el('span','brand',brand),el('span','model',model.join(' ')),
+                el('span','summary',active ? item.descripcion : item.diferencia));
+    if (active) {
+      const specs = el('ul','');
+      for (const feature of item.caracteristicas) specs.append(el('li','',feature));
+      info.append(specs);
+    }
+    const price = el('span','price',money.format(item.total_centavos / 100));
+    price.append(el('span','unit','MXN'));
+    const shipping = item.envio_centavos ? 'Incluye envío de ' + money.format(item.envio_centavos / 100) : 'Envío gratis';
+    const status = !item.stock ? 'Agotado' : !item.dentro_del_limite ? 'Supera tu límite' : 'Disponible';
+    info.append(price,el('span',status === 'Disponible' ? 'stock' : 'stock warn',status + ' · ' + shipping));
+    box.append(picture(item),info);
+    return box;
+  }
+  function back() {
+    if (!active || items.length < 2) return;
+    const index = items.indexOf(active);
+    active = null;
+    render();
+    root.querySelectorAll('.card')[index].focus({preventScroll:true});
+  }
+  function render() {
+    const head = el('header','');
+    const titles = {libros:'Libros', teclados:'Teclados', mouses:'Mouses'};
+    const title = el('span','identity',items.every(item => item.categoria === items[0].categoria) ? titles[items[0].categoria] : 'Catálogo');
+    if (items[0].categoria === 'mouses') title.prepend(icon('mark'));
+    if (active && items.length > 1) {
+      const close = el('button','back','← Ver opciones');
+      close.onclick = back;
+      head.append(close);
+    } else head.append(title);
+    head.append(el('span','mode','Simulación'));
+    const list = el('section','');
+    if (!active) list.append(...items.map(card));
+    root.replaceChildren(head,active ? card(active) : list);
+    if (!active) root.append(el('footer','','Toca una opción para ver los detalles.'));
+  }
+  document.addEventListener('keydown',e => { if (e.key === 'Escape') back(); });
+  function receive(result,meta) {
+    if (!Array.isArray(result?.result)) return;
+    if (!result.result.length) { root.replaceChildren(el('p','','Sin resultados en esta página.')); return; }
+    items = result.result;
+    enabled = result.fotos_activas === true || result.ilustraciones === true;
+    photos = meta?.fotos || {};
+    active = items.length === 1 ? items[0] : null;
+    render();
+  }
+  function post(method,params,id) {
+    // Structured cloning preserves undefined keys. A notification must omit id entirely.
+    const message = {jsonrpc:'2.0',method};
+    if (params !== undefined) message.params = params;
+    if (id !== undefined) message.id = id;
+    window.parent.postMessage(message,'*');
+  }
+  window.addEventListener('message',e => {
+    if (e.source !== window.parent || e.data?.jsonrpc !== '2.0') return;
+    const {id,result,method,params} = e.data;
+    if (id === 1 && result) post('ui/notifications/initialized');
+    if (method === 'ui/notifications/tool-result') receive(params.structuredContent,params._meta);
+  });
+  function chatgpt() { receive(window.openai?.toolOutput,window.openai?.toolResponseMetadata); }
+  window.addEventListener('openai:set_globals',e => {
+    if (e.detail?.globals?.toolOutput) chatgpt();
+  });
+  post('ui/initialize',{appInfo:{name:'Agentic Wallet',version:'1.0.0'},appCapabilities:{},protocolVersion:'2026-01-26'},1);
+  chatgpt();
+  new ResizeObserver(() => {
+    const height = Math.ceil(root.getBoundingClientRect().height);
+    if (!items.length) return;
+    post('ui/notifications/size-changed',{height});
+    window.openai?.notifyIntrinsicHeight?.(height);
+  }).observe(root);
+</script>
+</html>

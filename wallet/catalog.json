@@ -1,0 +1,484 @@
+{
+  "logitech-g305": {
+    "nombre": "Logitech G305 LIGHTSPEED",
+    "foto_alt": "Ilustración de Logitech G305 LIGHTSPEED",
+    "diferencia": "Inalámbrico de 2.4 GHz con receptor USB, 99 g",
+    "destaca_por": "inalámbrico",
+    "descripcion": "Mouse inalámbrico para gaming con receptor USB y una pila AA reemplazable.",
+    "caracteristicas": [
+      "Conexión inalámbrica LIGHTSPEED de 2.4 GHz",
+      "Sensor óptico HERO de hasta 12,000 DPI",
+      "Seis botones programables",
+      "Peso de 99 g"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "mouses"
+  },
+  "razer-deathadder-v3": {
+    "nombre": "Razer DeathAdder V3",
+    "foto_alt": "Ilustración de Razer DeathAdder V3",
+    "diferencia": "Con cable, ergonómico para diestros, 59 g",
+    "destaca_por": "ergonómico",
+    "descripcion": "Mouse alámbrico para gaming con carcasa ergonómica para la mano derecha.",
+    "caracteristicas": [
+      "Conexión USB con cable SpeedFlex",
+      "Sensor óptico Focus Pro 30K",
+      "Diseño ergonómico de 59 g"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "mouses"
+  },
+  "hyperx-pulsefire-haste-2": {
+    "nombre": "HyperX Pulsefire Haste 2",
+    "foto_alt": "Ilustración de HyperX Pulsefire Haste 2",
+    "diferencia": "Con cable, simétrico y ultraligero, 52 g",
+    "destaca_por": "ligero",
+    "descripcion": "Mouse alámbrico para gaming con forma simétrica, cable flexible y patines de baja fricción.",
+    "caracteristicas": [
+      "Conexión USB con cable HyperFlex 2",
+      "Sensor óptico HyperX de hasta 26,000 DPI",
+      "Seis botones programables",
+      "Peso de 52 g sin cable"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "mouses"
+  },
+  "ultimo-tren": {
+    "nombre": "La casa del último tren",
+    "foto_alt": "Ilustración de La casa del último tren",
+    "diferencia": "Una novela de misterio para las vacaciones",
+    "destaca_por": null,
+    "descripcion": "Una pasajera reconoce en la estación abandonada una casa que solo ha visto en sueños.",
+    "caracteristicas": [
+      "Suspenso",
+      "Novela de 288 páginas",
+      "Pasta blanda"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "libros"
+  },
+  "cada-domingo": {
+    "nombre": "Un caso cada domingo",
+    "foto_alt": "Ilustración de Un caso cada domingo",
+    "diferencia": "52 misterios para resolver juntos",
+    "destaca_por": null,
+    "descripcion": "Cada semana, un caso corto con pistas y una solución escondida al final. Ideal para leer en familia.",
+    "caracteristicas": [
+      "Misterio y detectives",
+      "52 casos independientes",
+      "Pasta dura"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "libros"
+  },
+  "atlas-enigmas": {
+    "nombre": "El atlas de los enigmas",
+    "foto_alt": "Ilustración de El atlas de los enigmas",
+    "diferencia": "Un viaje de pistas y acertijos",
+    "destaca_por": null,
+    "descripcion": "Recorre ciudades imaginarias en busca del cartógrafo que desapareció dentro de su propio mapa.",
+    "caracteristicas": [
+      "Aventura y misterio",
+      "18 mapas ilustrados",
+      "Formato grande"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "libros"
+  },
+  "recetas": {
+    "nombre": "La libreta de la abuela",
+    "foto_alt": "Ilustración de La libreta de la abuela",
+    "diferencia": "Cocina mexicana para compartir en familia",
+    "destaca_por": null,
+    "descripcion": "Un recetario con espacio para escribir los secretos de tu propia cocina.",
+    "caracteristicas": [
+      "40 recetas",
+      "Fotografías paso a paso",
+      "Encuadernación en espiral"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "libros"
+  },
+  "orbita": {
+    "nombre": "Órbita de papel",
+    "foto_alt": "Ilustración de Órbita de papel",
+    "diferencia": "Ciencia ficción en cuentos de diez minutos",
+    "destaca_por": null,
+    "descripcion": "Una tripulación recibe cartas desde una Tierra que dejó de existir hace siglos.",
+    "caracteristicas": [
+      "12 cuentos cortos",
+      "Espacio",
+      "Edición de bolsillo"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "libros"
+  },
+  "botanica": {
+    "nombre": "Un bosque en casa",
+    "foto_alt": "Ilustración de Un bosque en casa",
+    "diferencia": "Guía ilustrada de plantas para interiores",
+    "destaca_por": null,
+    "descripcion": "Aprende a elegir plantas según la luz que recibe cada rincón de tu casa.",
+    "caracteristicas": [
+      "Jardinería para principiantes",
+      "36 especies",
+      "Calendario de riego"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "libros"
+  },
+  "luciernagas": {
+    "nombre": "El faro de las luciérnagas",
+    "foto_alt": "Ilustración de El faro de las luciérnagas",
+    "diferencia": "Fantasía infantil para leer en voz alta",
+    "destaca_por": null,
+    "descripcion": "Dos hermanas buscan la última luz del mar antes de que acabe el verano.",
+    "caracteristicas": [
+      "Desde 6 años",
+      "48 páginas ilustradas",
+      "Pasta dura"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "libros"
+  },
+  "cartas": {
+    "nombre": "Cartas de abril",
+    "foto_alt": "Ilustración de Cartas de abril",
+    "diferencia": "Una historia de amor contada por correo",
+    "destaca_por": null,
+    "descripcion": "Durante veinte años, dos vecinos se escriben sin saber que viven en la misma calle.",
+    "caracteristicas": [
+      "Romance",
+      "Novela epistolar",
+      "216 páginas"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "libros"
+  },
+  "trazos": {
+    "nombre": "La ciudad a lápiz",
+    "foto_alt": "Ilustración de La ciudad a lápiz",
+    "diferencia": "Dibujo urbano para principiantes",
+    "destaca_por": null,
+    "descripcion": "Un cuaderno de ejercicios para aprender perspectiva dibujando tu colonia.",
+    "caracteristicas": [
+      "Arte",
+      "30 ejercicios",
+      "Papel para dibujar"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "libros"
+  },
+  "cumbres": {
+    "nombre": "Después de la cumbre",
+    "foto_alt": "Ilustración de Después de la cumbre",
+    "diferencia": "Crónicas de viaje por montañas de México",
+    "destaca_por": null,
+    "descripcion": "Cinco senderistas cuentan cómo cambió su vida al volver a casa.",
+    "caracteristicas": [
+      "Naturaleza",
+      "Fotografía de paisaje",
+      "160 páginas"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "libros"
+  },
+  "nube-60": {
+    "nombre": "Nube Mini 60",
+    "foto_alt": "Ilustración de Nube Mini 60",
+    "diferencia": "Compacto 60% silencioso e inalámbrico",
+    "destaca_por": null,
+    "descripcion": "Deja espacio para mover el mouse y alterna entre la laptop y la tableta.",
+    "caracteristicas": [
+      "Bluetooth",
+      "Membrana silenciosa",
+      "Sin flechas dedicadas"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "teclados"
+  },
+  "pulso-65": {
+    "nombre": "Pulso Arcade 65",
+    "foto_alt": "Ilustración de Pulso Arcade 65",
+    "diferencia": "Mecánico 65% para gaming con flechas",
+    "destaca_por": null,
+    "descripcion": "Combina teclas lineales de recorrido suave y flechas dedicadas en un cuerpo compacto.",
+    "caracteristicas": [
+      "Cable USB-C",
+      "Interruptores lineales",
+      "Luz RGB"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "teclados"
+  },
+  "lumen-75": {
+    "nombre": "Lumen Studio 75",
+    "foto_alt": "Ilustración de Lumen Studio 75",
+    "diferencia": "Inalámbrico 75% con perilla de volumen",
+    "destaca_por": null,
+    "descripcion": "Cambia de canción y ajusta el sonido mientras trabajas, sin soltar el teclado.",
+    "caracteristicas": [
+      "Bluetooth",
+      "Mecánico táctil",
+      "Teclas de función"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "teclados"
+  },
+  "faro-100": {
+    "nombre": "Faro Oficina 100",
+    "foto_alt": "Ilustración de Faro Oficina 100",
+    "diferencia": "Completo con teclado numérico y tecla Ñ",
+    "destaca_por": null,
+    "descripcion": "Para trabajar con hojas de cálculo y capturar números todo el día.",
+    "caracteristicas": [
+      "USB con cable",
+      "Español latinoamericano",
+      "Membrana silenciosa"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "teclados"
+  },
+  "eco-60": {
+    "nombre": "Eco Sprint 60",
+    "foto_alt": "Ilustración de Eco Sprint 60",
+    "diferencia": "Mecánico 60% con cable para gaming",
+    "destaca_por": null,
+    "descripcion": "Un diseño compacto y ligero para llevar a torneos.",
+    "caracteristicas": [
+      "USB-C desmontable",
+      "Interruptores rojos",
+      "Iluminación blanca"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "teclados"
+  },
+  "brisa-tkl": {
+    "nombre": "Brisa TKL",
+    "foto_alt": "Ilustración de Brisa TKL",
+    "diferencia": "Silencioso sin bloque numérico",
+    "destaca_por": null,
+    "descripcion": "Conserva la fila de funciones y las flechas para trabajar en espacios compartidos.",
+    "caracteristicas": [
+      "Cable USB",
+      "Perfil bajo",
+      "Español con Ñ"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "teclados"
+  },
+  "arco-ergo": {
+    "nombre": "Arco Dúo",
+    "foto_alt": "Ilustración de Arco Dúo",
+    "diferencia": "Ergonómico dividido con reposamuñecas",
+    "destaca_por": null,
+    "descripcion": "Separa las dos mitades para ajustar la posición de las manos.",
+    "caracteristicas": [
+      "Inalámbrico",
+      "Bluetooth",
+      "Inclinación ajustable"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "teclados"
+  },
+  "pixel-96": {
+    "nombre": "Pixel Creator 96",
+    "foto_alt": "Ilustración de Pixel Creator 96",
+    "diferencia": "Mecánico con teclado numérico compacto",
+    "destaca_por": null,
+    "descripcion": "Combina un bloque numérico con accesos para edición de video.",
+    "caracteristicas": [
+      "USB-C",
+      "Teclas programables",
+      "Interruptores intercambiables"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "teclados"
+  },
+  "ruta-mini": {
+    "nombre": "Ruta Viaje",
+    "foto_alt": "Ilustración de Ruta Viaje",
+    "diferencia": "Plegable y ligero para celular o tableta",
+    "destaca_por": null,
+    "descripcion": "Escribe fuera de casa y guarda el teclado doblado en una mochila pequeña.",
+    "caracteristicas": [
+      "Bluetooth",
+      "Inalámbrico",
+      "Batería recargable"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "teclados"
+  },
+  "norte-60": {
+    "nombre": "Norte Aurora 60",
+    "foto_alt": "Ilustración de Norte Aurora 60",
+    "diferencia": "Mecánico 60% inalámbrico para gaming",
+    "destaca_por": null,
+    "descripcion": "Conecta el receptor para jugar o usa el cable mientras cargas la batería.",
+    "caracteristicas": [
+      "Receptor USB de 2.4 GHz",
+      "USB-C",
+      "Luz RGB"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "teclados"
+  },
+  "delta": {
+    "nombre": "Delta Vertical",
+    "foto_alt": "Ilustración de Delta Vertical",
+    "diferencia": "Ergonómico vertical para oficina",
+    "destaca_por": null,
+    "descripcion": "Apoya la mano derecha en un ángulo vertical mientras trabajas.",
+    "caracteristicas": [
+      "Inalámbrico",
+      "Receptor USB",
+      "112 g"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "mouses"
+  },
+  "aire": {
+    "nombre": "Aire Mini",
+    "foto_alt": "Ilustración de Aire Mini",
+    "diferencia": "Compacto y silencioso para manos pequeñas",
+    "destaca_por": null,
+    "descripcion": "Cabe en la bolsa de la laptop y se conecta sin ocupar un puerto USB.",
+    "caracteristicas": [
+      "Bluetooth",
+      "Inalámbrico",
+      "70 g"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "mouses"
+  },
+  "sur": {
+    "nombre": "Sur Zurdo",
+    "foto_alt": "Ilustración de Sur Zurdo",
+    "diferencia": "Botones laterales para zurdos",
+    "destaca_por": null,
+    "descripcion": "La curva del costado da apoyo al pulgar de la mano izquierda.",
+    "caracteristicas": [
+      "Cable USB",
+      "Seis botones",
+      "82 g"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "mouses"
+  },
+  "orbita-pro": {
+    "nombre": "Órbita Pro",
+    "foto_alt": "Ilustración de Órbita Pro",
+    "diferencia": "Doce botones laterales para juegos MMO",
+    "destaca_por": null,
+    "descripcion": "Asigna atajos de teclado a la cuadrícula lateral para tenerlos a mano.",
+    "caracteristicas": [
+      "Gaming",
+      "USB con cable",
+      "108 g"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "mouses"
+  },
+  "trazo": {
+    "nombre": "Trazo Estudio",
+    "foto_alt": "Ilustración de Trazo Estudio",
+    "diferencia": "Rueda horizontal para diseño y edición",
+    "destaca_por": null,
+    "descripcion": "Recorre líneas de tiempo y lienzos amplios en dos direcciones.",
+    "caracteristicas": [
+      "Bluetooth inalámbrico",
+      "USB-C recargable",
+      "104 g"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "mouses"
+  },
+  "rayo": {
+    "nombre": "Rayo FPS",
+    "foto_alt": "Ilustración de Rayo FPS",
+    "diferencia": "Ligero y simétrico para gaming",
+    "destaca_por": null,
+    "descripcion": "Una carcasa perforada y un cable flexible para movimientos rápidos.",
+    "caracteristicas": [
+      "USB con cable",
+      "Sensor óptico",
+      "56 g"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "mouses"
+  },
+  "isla": {
+    "nombre": "Isla Silencio",
+    "foto_alt": "Ilustración de Isla Silencio",
+    "diferencia": "Clic silencioso para espacios compartidos",
+    "destaca_por": null,
+    "descripcion": "Puedes alternar entre dos computadoras desde un botón en la base.",
+    "caracteristicas": [
+      "Bluetooth inalámbrico",
+      "Receptor USB",
+      "87 g"
+    ],
+    "precio_centavos": 1,
+    "envio_centavos": 0,
+    "stock_inicial": 3,
+    "categoria": "mouses"
+  }
+}

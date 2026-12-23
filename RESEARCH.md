@@ -27,7 +27,7 @@ Revisamos estos trabajos después de construir el prototipo. Ninguno establece q
 
 ## Cómo sabremos si conviene mostrar tres opciones
 
-**Estudio propuesto · Sin resultados todavía.** Las [102 pruebas técnicas](README.md#pruebas) comprueban el funcionamiento del software. Para medir lo que cuesta elegir necesitamos observar a personas tomando decisiones.
+**Estudio propuesto · Sin resultados todavía.** Las [pruebas técnicas del MCP local](README.md#pruebas) comprueban el funcionamiento del software. Para medir lo que cuesta elegir necesitamos observar a personas tomando decisiones.
 
 Imagina que buscas un teclado para jugar en un escritorio pequeño, quieres conservar las flechas y prefieres evitar cables. Podrías decidir en diez segundos y descubrir después que el teclado necesita un cable. Por eso mediremos tanto el esfuerzo como el cumplimiento de tus requisitos.
 
